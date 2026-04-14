@@ -1,3 +1,18 @@
+# Dependências
 node_modules/
+
+# Sistema
 .DS_Store
 *.log
+Thumbs.db
+
+# Imagens de referência para IA (não são do site)
+ai-ready-images/
+
+# Versão descartada
+v1/
+
+# Documentos internos de briefing (não são do site)
+Sobre-Pantoja-Resumo.md
+prompt-inicial.md
+TODO-precificacao.md
