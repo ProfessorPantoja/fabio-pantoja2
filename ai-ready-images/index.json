@@ -1,0 +1,74 @@
+{
+  "images": [
+    {
+      "original_file": "portfolio-admpf.png",
+      "original_size": {
+        "width": 1277,
+        "height": 7469
+      },
+      "overview_file": "portfolio-admpf/overview.png",
+      "manifest_file": "portfolio-admpf/manifest.json",
+      "tile_count": 8,
+      "grid": {
+        "rows": 8,
+        "cols": 1
+      }
+    },
+    {
+      "original_file": "portfolio-biblia.png",
+      "original_size": {
+        "width": 1277,
+        "height": 1016
+      },
+      "overview_file": "portfolio-biblia/overview.png",
+      "manifest_file": "portfolio-biblia/manifest.json",
+      "tile_count": 1,
+      "grid": {
+        "rows": 1,
+        "cols": 1
+      }
+    },
+    {
+      "original_file": "portfolio-marceni.png",
+      "original_size": {
+        "width": 1277,
+        "height": 5146
+      },
+      "overview_file": "portfolio-marceni/overview.png",
+      "manifest_file": "portfolio-marceni/manifest.json",
+      "tile_count": 6,
+      "grid": {
+        "rows": 6,
+        "cols": 1
+      }
+    },
+    {
+      "original_file": "portfolio-vereda.png",
+      "original_size": {
+        "width": 1277,
+        "height": 9592
+      },
+      "overview_file": "portfolio-vereda/overview.png",
+      "manifest_file": "portfolio-vereda/manifest.json",
+      "tile_count": 11,
+      "grid": {
+        "rows": 11,
+        "cols": 1
+      }
+    },
+    {
+      "original_file": "portfolio-verticalcor.png",
+      "original_size": {
+        "width": 1277,
+        "height": 5662
+      },
+      "overview_file": "portfolio-verticalcor/overview.png",
+      "manifest_file": "portfolio-verticalcor/manifest.json",
+      "tile_count": 6,
+      "grid": {
+        "rows": 6,
+        "cols": 1
+      }
+    }
+  ]
+}
